@@ -35,7 +35,7 @@ export class MarkersPageComponent implements AfterViewInit {
     if (typeof document !== 'undefined') {
       this.map = new Map({
         container: this.divMap.nativeElement, // container ID
-        style: 'mapbox://styles/mapbox/streets-v12', // style URL
+        style: 'mapbox://styles/mapbox/standard-satellite', // style URL
         center: this.currentLngLat, // starting position [lng, lat]
         zoom: this.zoom // starting zoom
       });
